@@ -1,0 +1,4 @@
+﻿seed,baseline_accuracy,cutout_accuracy,cutout_minus_baseline_pp,both_correct,corrected,new_error,persistent_error
+0,0.9002,0.9042,0.40000000000000036,8611,431,391,567
+1,0.9037,0.9072,0.35000000000000586,8661,411,376,552
+2,0.8992,0.91,1.0800000000000032,8652,448,340,560

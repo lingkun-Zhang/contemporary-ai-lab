@@ -1,0 +1,10 @@
+﻿run_id,arm,seed,clean,square16,four8,two_rect8x16
+G_none_seed0,none,0,0.9448,0.8112,0.6438,0.7777
+G_none_seed1,none,1,0.9454,0.8067,0.6197,0.7757
+G_none_seed2,none,2,0.9461,0.8057,0.6189,0.7699
+G_square16_seed0,square16,0,0.9553,0.929,0.9252,0.9273
+G_square16_seed1,square16,1,0.9575,0.9321,0.9241,0.9268
+G_square16_seed2,square16,2,0.9529,0.9291,0.9235,0.9255
+G_four8_seed0,four8,0,0.9509,0.9212,0.9234,0.9253
+G_four8_seed1,four8,1,0.9529,0.9247,0.9283,0.9278
+G_four8_seed2,four8,2,0.9514,0.9202,0.9263,0.9266

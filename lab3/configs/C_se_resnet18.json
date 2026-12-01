@@ -1,0 +1,14 @@
+{
+  "name": "C_se_resnet18",
+  "model": "se_resnet18",
+  "epochs": 100,
+  "batch_size": 128,
+  "lr": 0.1,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "augment": true,
+  "cutout_length": 0,
+  "workers": 0,
+  "amp": true,
+  "deterministic": true
+}

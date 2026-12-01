@@ -1,0 +1,7 @@
+﻿seed,true_class,wrong_prediction,baseline_count,candidate_count,stayed_same_confusion,confusion_fixed_to_correct,confusion_changed_to_other_wrong_class,new_confusion_from_correct,new_confusion_from_other_wrong_class
+0,cat,dog,49,61,29,17,3,27,5
+0,dog,cat,62,50,24,34,4,19,7
+1,cat,dog,64,47,23,39,2,20,4
+1,dog,cat,57,55,28,26,3,22,5
+2,cat,dog,62,51,24,34,4,20,7
+2,dog,cat,57,52,25,30,2,23,4

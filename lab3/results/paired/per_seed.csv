@@ -1,0 +1,4 @@
+﻿seed,n,baseline_accuracy,candidate_accuracy,delta,both_correct,corrected,new_error,persistent_error,ci95_low,ci95_high
+0,10000,0.9448,0.9561,0.0113,9278,283,170,269,0.0072,0.0155
+1,10000,0.9454,0.9564,0.011,9284,280,170,266,0.0068,0.0152
+2,10000,0.9461,0.9568,0.0107,9292,276,169,263,0.0066,0.0148

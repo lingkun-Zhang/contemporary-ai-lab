@@ -1,0 +1,22 @@
+{
+  "name": "G_square_constant",
+  "model": "resnet18",
+  "epochs": 100,
+  "batch_size": 128,
+  "lr": 0.1,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "optimizer": "sgd",
+  "label_smoothing": 0.0,
+  "min_lr": 0.1,
+  "augment": true,
+  "cutout_length": 0,
+  "split_seed": 42,
+  "workers": 0,
+  "amp": true,
+  "deterministic": true,
+  "data_root": "../../data",
+  "output_root": "runs",
+  "threads": 4,
+  "geometry_arm": "square16"
+}

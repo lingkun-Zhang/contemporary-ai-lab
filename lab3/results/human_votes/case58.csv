@@ -1,0 +1,13 @@
+﻿run_id,group,seed,image_index,official_label,predicted_label,confidence,high_confidence_error,official_label_vote_support,prediction_vote_support,support_bin,human_plurality,annotations,audit_category
+B_resnet18_seed0,B,0,58,deer,dog,0.869135856628418,False,0.8653846153846154,0.019230769230769232,support_gt_70_lt_90,deer,52,official_label_error
+B_resnet18_seed1,B,1,58,deer,horse,0.7273426651954651,False,0.8653846153846154,0.07692307692307693,support_gt_70_lt_90,deer,52,official_label_error
+B_resnet18_seed2,B,2,58,deer,dog,0.9218313694000244,True,0.8653846153846154,0.019230769230769232,support_gt_70_lt_90,deer,52,high_confidence_error_on_intermediate_support_image
+C_se_resnet18_seed0,C,0,58,deer,horse,0.6541467308998108,False,0.8653846153846154,0.07692307692307693,support_gt_70_lt_90,deer,52,official_label_error
+C_se_resnet18_seed1,C,1,58,deer,horse,0.5821459293365479,False,0.8653846153846154,0.07692307692307693,support_gt_70_lt_90,deer,52,official_label_error
+C_se_resnet18_seed2,C,2,58,deer,dog,0.7110539078712463,False,0.8653846153846154,0.019230769230769232,support_gt_70_lt_90,deer,52,official_label_error
+D_resnet18_cutout_seed0,D,0,58,deer,dog,0.8955976963043213,False,0.8653846153846154,0.019230769230769232,support_gt_70_lt_90,deer,52,official_label_error
+D_resnet18_cutout_seed1,D,1,58,deer,dog,0.4873066842556,False,0.8653846153846154,0.019230769230769232,support_gt_70_lt_90,deer,52,official_label_error
+D_resnet18_cutout_seed2,D,2,58,deer,dog,0.9537096619606018,True,0.8653846153846154,0.019230769230769232,support_gt_70_lt_90,deer,52,high_confidence_error_on_intermediate_support_image
+E_se_resnet18_cutout_seed0,E,0,58,deer,dog,0.9937021732330322,True,0.8653846153846154,0.019230769230769232,support_gt_70_lt_90,deer,52,high_confidence_error_on_intermediate_support_image
+E_se_resnet18_cutout_seed1,E,1,58,deer,dog,0.9819543361663818,True,0.8653846153846154,0.019230769230769232,support_gt_70_lt_90,deer,52,high_confidence_error_on_intermediate_support_image
+E_se_resnet18_cutout_seed2,E,2,58,deer,dog,0.9896557331085205,True,0.8653846153846154,0.019230769230769232,support_gt_70_lt_90,deer,52,high_confidence_error_on_intermediate_support_image

@@ -1,0 +1,5 @@
+# Install the CUDA build appropriate for your driver using the official PyTorch instructions.
+torch>=2.6,<3
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+Pillow>=10,<13
