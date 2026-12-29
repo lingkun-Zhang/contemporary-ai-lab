@@ -1,0 +1,14 @@
+/code/data/
+/code/models/
+/code/results/
+__pycache__/
+.venv/
+.pytest_cache/
+*.py[cod]
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.zip
+*.docx
+.env
